@@ -1,0 +1,83 @@
+# Dockerignore file for VIN Analyzer
+
+# Git files
+.git
+.gitignore
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Test files
+tests/
+test_*.py
+*_test.py
+
+# Documentation
+docs/
+*.md
+README.md
+
+# Batch processing files (if any remain)
+batch_*.py
+batch_*.json
+*_summary.csv
+
+# Uploads and temporary files
+uploads/
+temp/
+tmp/
+
+# Development files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Lock files (use requirements.txt instead)
+uv.lock
+poetry.lock
+Pipfile.lock
